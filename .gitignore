@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+participantes.db
+participantes.xlsx
